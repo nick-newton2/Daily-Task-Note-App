@@ -1,0 +1,10 @@
+[package]
+name = "daily_hero"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+eframe = "0.31.0" # Latest stable as of knowledge (or recent)
+chrono = "0.4"
+serde = { version = "1.0", features = ["derive"] }
+image = { version = "0.25", default-features = false, features = ["png", "jpeg"] }

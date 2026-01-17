@@ -1,0 +1,17 @@
+# Rust
+/target/
+**/*.rs.bk
+
+# macOS
+.DS_Store
+
+# IDEs
+.vscode/
+.idea/
+
+# App Bundles
+Daily Hero.app/
+daily_hero.iconset/
+daily_hero.icns
+daily notes/
+assets/icon_rounded.png
