@@ -1,6 +1,6 @@
 # Daily Hero 🛡️
 
-A simple, native macOS todo list application built with Rust.
+A simple, easy, native macOS todo list application built with Rust.
 
 ![Icon](assets/icon.png)
 
